@@ -1,0 +1,30 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.env
+.vs/
+*.partial/
+.devin/
+.DS_Store
+.devin-session-summary.md
+.vscode/
+~$*
+.factory/
+.codegraph/
+# Keep vendor inputs and derived reports local.
+/data/
+/reports/
+/bloomberg-pull.patch
+# Exports and generated files can also be saved outside the default folders.
+*.csv
+*.csv.gz
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.xls*
+*.log
+*.pdf
+*.docx
+*.zip
+meta.json
